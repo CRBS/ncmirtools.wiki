@@ -5,3 +5,5 @@ Welcome to the ncmirtools wiki!
 [mpidir.py](mpidir.py)
 
 [projectdir.py](projectdir.py)
+
+[projectsearch.py](projectsearch.py)
