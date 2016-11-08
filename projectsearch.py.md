@@ -3,3 +3,11 @@ Given a <keyword> this script searches the database for any projects where the k
 ```Bash
 <project id>   <project name>
 ```
+
+Example usage:
+
+```Bash
+$ projectsearch.py funss
+No matching projects found
+$
+```
