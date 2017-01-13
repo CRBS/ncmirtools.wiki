@@ -6,7 +6,7 @@ usage: mpidir.py [-h] [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                  [--prefixdir PREFIXDIR] [--version]
                  mpid
 
-              Version 0.2.0
+              Version 0.3.0
 
               Outputs the directory, or directories where the given
               <mpid> or Microscopy id resides on the filesystem.
