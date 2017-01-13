@@ -5,7 +5,7 @@ usage: projectdir.py [-h] [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                      [--prefixdir PREFIXDIR] [--version]
                      projectid
 
-              Version 0.2.0
+              Version 0.3.0
 
               Outputs the directory, or directories where the given
               <projectid> or Project id resides on the filesystem.
