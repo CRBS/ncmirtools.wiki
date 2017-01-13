@@ -7,3 +7,5 @@ Welcome to the ncmirtools wiki!
 [projectdir.py](projectdir.py)
 
 [projectsearch.py](projectsearch.py)
+
+[mpidinfo.py](mpidinfo.py)
