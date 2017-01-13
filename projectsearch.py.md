@@ -10,7 +10,7 @@ usage: projectsearch.py [-h] [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
                         [--homedir HOMEDIR] [--version]
                         keyword
 
-              Version 0.2.0
+              Version 0.3.0
 
               Given a <keyword> this script searches the database for any
               projects where the keyword exists in the project name or
