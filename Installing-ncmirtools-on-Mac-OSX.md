@@ -10,17 +10,21 @@ To install **ncmirtools** open a terminal and run the following commands (requir
 ```Bash
 sudo pip install ncmirtools
 ```
-If the above complains **pip** is missing then run this:
+
+**If the above complains **pip** is missing then run this:**
 
 ```Bash
 sudo easy_install pip
 ```
+
+**Now try installing **ncmirtools** again**
+
 ```Bash
 sudo pip install ncmirtools
 ```
 If the above complains with permission denied errors, odds are [six][six] library could NOT be updated. 
 
-Run this:
+**Run this:**
 
 ```Bash
 wget https://pypi.python.org/packages/b3/b2/238e2590826bfdd113244a40d9d3eb26918bd798fc187e2360a8367068db/six-1.10.0.tar.gz#md5=34eed507548117b2ab523ab14b2f8b55
@@ -29,7 +33,7 @@ cd six-1.10.0
 sudo python setup.py install
 ```
 
-Finally this should work:
+**Finally this should work:**
 
 ```Bash
 sudo pip install ncmirtools
