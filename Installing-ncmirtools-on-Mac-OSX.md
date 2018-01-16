@@ -24,7 +24,7 @@ sudo pip install ncmirtools
 ```
 If the above complains with permission denied errors, odds are [six][six] library could NOT be updated. 
 
-**Run this:**
+**Run this (may not work):**
 
 ```Bash
 sudo pip install ncmirtools --ignore-installed six
