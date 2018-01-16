@@ -27,6 +27,12 @@ If the above complains with permission denied errors, odds are [six][six] librar
 **Run this:**
 
 ```Bash
+sudo pip install ncmirtools --ignore-installed six
+```
+
+And if the above fails fall back to this:
+
+```Bash
 wget https://pypi.python.org/packages/b3/b2/238e2590826bfdd113244a40d9d3eb26918bd798fc187e2360a8367068db/six-1.10.0.tar.gz#md5=34eed507548117b2ab523ab14b2f8b55
 tar -zxf six-1.10.0.tar.gz
 cd six-1.10.0
