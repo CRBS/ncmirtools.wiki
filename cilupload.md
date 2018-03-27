@@ -14,6 +14,8 @@ Duration in seconds: 40
 Error Message: None
 ```
 
+**How to use:**
+
 ```Bash
 usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
 
