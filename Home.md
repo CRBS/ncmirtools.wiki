@@ -9,3 +9,5 @@ Welcome to the ncmirtools wiki!
 [projectsearch.py](projectsearch.py)
 
 [mpidinfo.py](mpidinfo.py)
+
+[ncmirtool.py](ncmirtool.py)
