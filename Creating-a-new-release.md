@@ -26,9 +26,7 @@ make lint
 ```
 Lint should not complain
 
-```Bash
-
-```
+Update **HISTORY.rst** with release notes and commit to **master**
 
 # Committing code
 
