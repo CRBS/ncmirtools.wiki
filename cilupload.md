@@ -21,10 +21,10 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
 
          This tool uploads a file to the Cell Image Library (CIL).
          This tool then outputs an ID registered with the CIL upon success.
-        
-         When run this script will output the following to standard out 
+
+         When run this script will output the following to standard out
          for a successful run with a zero exit code:
-         
+
          Success: True
          Id: <CIL Id>
          Destination path: <Path on remote server where file was uploaded>
@@ -34,10 +34,14 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
 
          Upon failure a non-zero exit code will be returned and log
          messages will be output at ERROR level denoting the problems along
-         with an Exception. 
-         
-         NOTE: 
-         
+         with an Exception.
+
+         WARNING: This implementation does not check if file has been uploaded
+                  already and will proceed to overwrite the file on the remote
+                  server and request a new CIL id via the REST service.
+
+         NOTE:
+
          This script requires a configuration file which contains
          information on what data to sync to where
 
@@ -45,40 +49,40 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
          is looked for in these paths with values in last path
          taking precedence:
 
-         /etc/ncmirtools.conf, /home/$USER/.ncmirtools.conf
+         /etc/ncmirtools.conf, $HOME/.ncmirtools.conf
 
          The configuration file should have values in this format:
-         
+
          [ciluploader]
-         
-         private_key      = <path to private ssh key>
-         private_key_passphrase    = <private ssh key passphrase>
-         username         = <ssh username>
-         host             = <remote CIL server>
-         destination_dir  = <remote CIL directory>
-         resturl        = <url for rest service ie http://cilrest.crbs.ucsd.edu>
-         restusername       = <user login for rest service>
-         restpassword       = <user password for rest service>
-         
+
+         private_key             = <path to private ssh key>
+         private_key_passphrase  = <private ssh key passphrase>
+         username                = <ssh username>
+         host                    = <remote CIL server>
+         destination_dir         = <remote CIL directory>
+         resturl                 = <REST url service>
+         restusername            = <user login for rest service>
+         restpassword            = <user password for rest service>
+
          NOTE: If private key does not need a password just comment out
-               or omit private_key_passphrase parameter from configuration. 
-               
+               or omit private_key_passphrase parameter from configuration.
+
                Also note, if private key password is put in configuration
-               file be sure to restrict read access. 
-               
-               Example: For Linux if file is in home directory: 
-               chmod 0600 ~/.ncmirtools.conf  
-               
+               file be sure to restrict read access.
+
+               Example: For Linux if file is in home directory:
+               chmod 0600 ~/.ncmirtools.conf
+
          Example:
-         
-         private_key      = /home/foo/.ssh/mykey
-         private_key_passphrase    = 12345
-         username         = ciluploader
-         host             = cilupload.foo.invalid
-         destination_dir  = /home/ciluploader/uploads
-         resturl        = http://cilrest.crbs.ucsd.edu
-         restusername       = cilrestuser
-         restpassword       = 67890
+
+         private_key             = /home/foo/.ssh/mykey
+         private_key_passphrase  = 12345
+         username                = ciluploader
+         host                    = cilupload.foo.invalid
+         destination_dir         = /home/ciluploader/uploads
+         resturl                 = http://cilrest.crbs.ucsd.edu
+         restusername            = cilrestuser
+         restpassword            = 67890
 
 positional arguments:
   data               Data file to upload, can be any file
