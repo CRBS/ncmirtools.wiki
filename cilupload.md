@@ -45,7 +45,7 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
          is looked for in these paths with values in last path
          taking precedence:
 
-         /etc/ncmirtools.conf, /home/churas/.ncmirtools.conf
+         /etc/ncmirtools.conf, /home/$USER/.ncmirtools.conf
 
          The configuration file should have values in this format:
          
