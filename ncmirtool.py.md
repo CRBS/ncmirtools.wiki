@@ -8,4 +8,4 @@ ncmirtool.py <command> (command options)
 
 ## Supported commands
 
-cilupload
+[cilupload](cilupload)
