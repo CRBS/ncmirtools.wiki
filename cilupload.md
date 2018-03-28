@@ -1,6 +1,6 @@
 [cil]: http://www.cellimagelibrary.org
 
-This tool, invoked with [ncmirtool.py](ncmirtool.py), enables a user to submit data to [Cell Image Library (CIL)][cil]
+This **prototype** tool, invoked with [ncmirtool.py](ncmirtool.py), enables a user to submit data to [Cell Image Library (CIL)][cil]. 
 
 **Example usage:**
 
@@ -79,10 +79,6 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
          resturl        = http://cilrest.crbs.ucsd.edu
          restusername       = cilrestuser
          restpassword       = 67890
-         
-         
-
-    
 
 positional arguments:
   data               Data file to upload, can be any file
