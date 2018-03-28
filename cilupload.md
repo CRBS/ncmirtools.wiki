@@ -75,6 +75,7 @@ usage: ncmirtool.py cilupload [-h] [--homedir HOMEDIR] data
 
          Example:
 
+         [ciluploader]
          private_key             = /home/foo/.ssh/mykey
          private_key_passphrase  = 12345
          username                = ciluploader
