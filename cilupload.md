@@ -1,5 +1,7 @@
 [cil]: http://www.cellimagelibrary.org
 [putty]: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+[paramiko]: http://www.paramiko.org/
+[openssh]: https://www.openssh.com/
 
 This **prototype** tool, invoked with [ncmirtool.py](ncmirtool.py), enables a user to submit data to [Cell Image Library (CIL)][cil]. 
 
@@ -97,6 +99,6 @@ optional arguments:
 
 ### NOTES for Windows users
 
-cilupload uses paramiko for upload and this tool requires openssh key files. If you are using [Putty][putty] keys a converted copy of the key must be created. Notes about this can be found here:
+cilupload uses [Paramiko][paramiko] for upload and this tool requires [openssh][openssh] key files. If you are using [Putty][putty] keys a converted copy of the key must be created. Notes about this can be found here:
 
 https://stackoverflow.com/questions/8382847/how-to-ssh-connect-through-python-paramiko-with-public-key
