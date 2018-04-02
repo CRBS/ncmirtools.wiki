@@ -1,4 +1,5 @@
 [cil]: http://www.cellimagelibrary.org
+[putty]: https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
 This **prototype** tool, invoked with [ncmirtool.py](ncmirtool.py), enables a user to submit data to [Cell Image Library (CIL)][cil]. 
 
@@ -93,3 +94,9 @@ optional arguments:
   --homedir HOMEDIR  Sets alternate home directory under which the
                      .ncmirtools.conf is loaded (default ~)
 ```
+
+### NOTES for Windows users
+
+cilupload uses paramiko for upload and this tool requires openssh key files. If you are using [Putty][putty] keys a converted copy of the key must be created. Notes about this can be found here:
+
+https://stackoverflow.com/questions/8382847/how-to-ssh-connect-through-python-paramiko-with-public-key
